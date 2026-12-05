@@ -1,0 +1,10 @@
+# 运行时数据与凭证（严禁提交）
+.data/
+
+# 研究用第三方 bundle 快照
+_research/
+
+# Node / 编辑器
+node_modules/
+*.log
+.DS_Store

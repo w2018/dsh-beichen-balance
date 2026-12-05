@@ -1,0 +1,8 @@
+# dsh-beichen-balance — 把 Client 半区插进 profile 的加载器树。
+#
+# Host 半区：注册 /beichen-balance/api/{state,config,query,test}，Node 侧请求上游
+#            https://api.beichenapi.com/v1/usage（Bearer Key），仅服务回环地址。
+# Client 半区：sidebar.footer.action（余额小条）+ main（余额/用量面板，含设置）。
+- insert:
+    - id: beichen-balance
+      name: dsh-beichen-balance
